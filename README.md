@@ -1,3 +1,3 @@
 ## Hi, I'm Jack 👋
 
-Still typing. Still fixing. Still shipping (eventually). 🤙
+Forever curious, always improving, never quite comfortable, and building something that matters.
